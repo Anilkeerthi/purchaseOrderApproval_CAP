@@ -1,0 +1,111 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Departments
+# @name Departments_GET
+GET {{server}}/odata/v4/my-purchase-oa/Departments
+Authorization: Basic {{username}}:{{password}}
+
+
+### Departments
+# @name Departments_POST
+POST {{server}}/odata/v4/my-purchase-oa/Departments
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "5466244c-afd9-49fb-b716-85ca9339748a",
+  "name": "name-5466244",
+  "totalBudget": 4068625106103.95,
+  "usedBudget": 4181881289186.51
+}
+
+
+### Departments
+# @name Departments_PATCH
+PATCH {{server}}/odata/v4/my-purchase-oa/Departments/5466244c-afd9-49fb-b716-85ca9339748a
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "5466244c-afd9-49fb-b716-85ca9339748a",
+  "name": "name-5466244",
+  "totalBudget": 4068625106103.95,
+  "usedBudget": 4181881289186.51
+}
+
+
+### Departments
+# @name Departments_DELETE
+DELETE {{server}}/odata/v4/my-purchase-oa/Departments/5466244c-afd9-49fb-b716-85ca9339748a
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### PurchaseRequests
+# @name PurchaseRequests_GET
+GET {{server}}/odata/v4/my-purchase-oa/PurchaseRequests
+Authorization: Basic {{username}}:{{password}}
+
+
+### PurchaseRequests
+# @name PurchaseRequests_POST
+POST {{server}}/odata/v4/my-purchase-oa/PurchaseRequests
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "requesterName": "requesterName-24174034",
+  "employeeId": "employeeId-24174034",
+  "email": "email-24174034",
+  "department": {
+    "ID": "5466244c-afd9-49fb-b716-85ca9339748a"
+  },
+  "category": "category-24174034",
+  "itemDescription": "itemDescription-24174034",
+  "quantity": 76,
+  "unitPrice": 5782920603286.69,
+  "totalAmount": 6667844405759.21,
+  "vendorName": "vendorName-24174034",
+  "vendorContact": "vendorContact-24174034",
+  "justification": "justification-24174034",
+  "urgency": "urgency-24174034",
+  "overBudget": true
+}
+
+
+### PurchaseRequests
+# @name PurchaseRequests_PATCH
+PATCH {{server}}/odata/v4/my-purchase-oa/PurchaseRequests/24174034-42c8-430c-8c56-714aedc8b718
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": "24174034-42c8-430c-8c56-714aedc8b718",
+  "requesterName": "requesterName-24174034",
+  "employeeId": "employeeId-24174034",
+  "email": "email-24174034",
+  "department": {
+    "ID": "5466244c-afd9-49fb-b716-85ca9339748a"
+  },
+  "category": "category-24174034",
+  "itemDescription": "itemDescription-24174034",
+  "quantity": 76,
+  "unitPrice": 5782920603286.69,
+  "totalAmount": 6667844405759.21,
+  "vendorName": "vendorName-24174034",
+  "vendorContact": "vendorContact-24174034",
+  "justification": "justification-24174034",
+  "urgency": "urgency-24174034",
+  "overBudget": true,
+  "status": "status-24174034"
+}
+
+
+### PurchaseRequests
+# @name PurchaseRequests_DELETE
+DELETE {{server}}/odata/v4/my-purchase-oa/PurchaseRequests/24174034-42c8-430c-8c56-714aedc8b718
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
